@@ -4,6 +4,8 @@ Galloway, New Jersey | [lovednnac@gmail.com](mailto:lovednnac@gmail.com)
 
 I build practical AI-assisted systems, automations, dashboards, and internal workflows for trading and operations teams. My background blends futures trading workflows, QA/SDET practices, software development, support operations, community operations, and small-business infrastructure.
 
+**[Download my resume (PDF)](resume/cindy-hewitt-resume.pdf)**
+
 I understand the user side of futures trading and prop firm workflows because I actively work in that world. My focus is not hype. It is useful tooling, clear workflows, better support systems, and AI-assisted development that helps people make cleaner decisions and run smoother operations.
 
 ## What I Build
@@ -244,7 +246,7 @@ Previously Fractional Director of Technology and Operations. Current fractional 
 
 ## Resume
 
-See [resume/README.md](resume/README.md) for the downloadable resume area. No PDF or DOCX file is included until a real resume file is provided.
+[Download my resume (PDF)](resume/cindy-hewitt-resume.pdf)
 
 ## Contact
 
